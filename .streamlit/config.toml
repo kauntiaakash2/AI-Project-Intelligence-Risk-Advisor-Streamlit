@@ -1,0 +1,32 @@
+[server]
+maxUploadSize = 20
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[theme]
+base = "dark"
+primaryColor = "#7088f0"
+backgroundColor = "#05070f"
+secondaryBackgroundColor = "#10131f"
+textColor = "#f5f6fa"
+borderColor = "#252a3d"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+showWidgetBorder = true
+font = "DM Sans, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#0a0d18"
+secondaryBackgroundColor = "#151929"
+
+[[theme.fontFaces]]
+family = "DM Sans"
+url = "app/static/dm-sans.woff2"
+weight = "100 1000"
+style = "normal"
