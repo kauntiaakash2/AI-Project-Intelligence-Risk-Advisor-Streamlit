@@ -1,0 +1,7 @@
+Task,Owner,Due,Status,Depends On
+Create DB schema,Riya,2026-11-10,Done,
+Events API,Riya,2026-11-24,In Progress,Create DB schema
+Registration form UI,Arjun,2026-11-26,In Progress,Events API
+Email reminder service,,2026-12-06,Not Started,SMTP approval
+QR check-in,Arjun,2026-12-08,Not Started,Registration form UI
+Deployment pipeline,,2026-12-12,Not Started,

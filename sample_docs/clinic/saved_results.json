@@ -1,0 +1,1108 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "recorded": "2026-12-22T08:50:00+00:00",
+ "analysis": {
+  "scope": {
+   "not_found": [],
+   "coverage": {
+    "chunks_used": 20,
+    "chunks_total": 20,
+    "task_rows_checked": 120,
+    "partial": false
+   },
+   "goals": [
+    {
+     "evidence": "missed appointments from 18 percent to 9 percent within six months of launch.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "Reduce missed appointments from 18 percent to 9 percent within six months of launch"
+    },
+    {
+     "evidence": "A second goal is to let patients book, move or cancel a visit online without calling reception.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "Allow patients to book, move or cancel a visit online without calling reception"
+    },
+    {
+     "evidence": "The goal is to cut missed appointments from 18 percent to 9 percent within six months of launch.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "cut missed appointments from 18 percent to 9 percent within six months of launch"
+    }
+   ],
+   "milestones": [
+    {
+     "evidence": "The booking prototype is due on 19 February 2027.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Booking prototype",
+     "due_date": "19 February 2027"
+    },
+    {
+     "evidence": "The SMS reminder service is due on 26 March 2027.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "SMS reminder service",
+     "due_date": "26 March 2027"
+    },
+    {
+     "evidence": "The pilot at the Northgate site starts on 23 April 2027.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Northgate site pilot",
+     "due_date": "23 April 2027"
+    },
+    {
+     "evidence": "All four sites go live on 28 May 2027.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Full launch (all four sites)",
+     "due_date": "28 May 2027"
+    },
+    {
+     "evidence": "Tomas to correct the Northgate room names by 15 January 2027.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "name": "Tomas to correct the Northgate room names",
+     "due_date": "15 January 2027"
+    },
+    {
+     "evidence": "Priya to send the messaging supplier contract for signature by 18 January 2027.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "name": "Priya to send the messaging supplier contract for signature",
+     "due_date": "18 January 2027"
+    },
+    {
+     "evidence": "Callum to request the test environment from the hospital trust by 14 January 2027.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "name": "Callum to request the test environment from the hospital trust",
+     "due_date": "14 January 2027"
+    }
+   ],
+   "deliverables": [
+    {
+     "evidence": "The portal includes online booking, SMS reminders, a clinician calendar and a reporting screen for site managers.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Online booking",
+     "description": null
+    },
+    {
+     "evidence": "The portal includes online booking, SMS reminders, a clinician calendar and a reporting screen for site managers.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "SMS reminders",
+     "description": null
+    },
+    {
+     "evidence": "The portal includes online booking, SMS reminders, a clinician calendar and a reporting screen for site managers.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Clinician calendar",
+     "description": null
+    },
+    {
+     "evidence": "The portal includes online booking, SMS reminders, a clinician calendar and a reporting screen for site managers.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Reporting screen for site managers",
+     "description": null
+    },
+    {
+     "evidence": "BK-1 | A patient can book an appointment online in under three minutes.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Online booking",
+     "description": "Patients can book an appointment online in under three minutes."
+    },
+    {
+     "evidence": "BK-2 | A held time is released after 10 minutes without confirmation.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Held time release",
+     "description": "A held time is released after 10 minutes without confirmation."
+    },
+    {
+     "evidence": "BK-3 | A patient can cancel or move a visit up to 24 hours before it starts.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Appointment cancellation/move",
+     "description": "A patient can cancel or move a visit up to 24 hours before it starts."
+    },
+    {
+     "evidence": "RM-1 | The system sends an SMS reminder 48 hours before each appointment.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "SMS reminder",
+     "description": "The system sends an SMS reminder 48 hours before each appointment."
+    },
+    {
+     "evidence": "RM-2 | A patient can cancel by replying to the reminder.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Cancel via SMS reply",
+     "description": "A patient can cancel by replying to the reminder."
+    },
+    {
+     "evidence": "CL-1 | Clinicians see calendar changes within 5 seconds.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Clinician calendar real‑time updates",
+     "description": "Clinicians see calendar changes within 5 seconds."
+    },
+    {
+     "evidence": "RP-1 | Site managers can export a monthly report of missed appointments.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Monthly missed‑appointment report export",
+     "description": "Site managers can export a monthly report of missed appointments."
+    },
+    {
+     "evidence": "SEC-1 | All staff accounts must use two-factor authentication.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Two‑factor authentication for staff accounts",
+     "description": "All staff accounts must use two-factor authentication."
+    },
+    {
+     "evidence": "NF-1 | The portal must support 1200 concurrent patients.",
+     "source": "clinic_requirements.docx",
+     "verified": true,
+     "origin": "model",
+     "name": "Support 1200 concurrent patients",
+     "description": "The portal must support 1200 concurrent patients."
+    }
+   ],
+   "out_of_scope": [
+    {
+     "evidence": "Video consultations are excluded from this project.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "Video consultations are excluded from this project"
+    },
+    {
+     "evidence": "Billing and insurance claims also stay in the existing finance system and will not be changed.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "Billing and insurance claims will remain in the existing finance system and will not be changed"
+    }
+   ],
+   "responsibilities": [
+    {
+     "evidence": "Priya Nair is the product owner.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Priya Nair",
+     "role_or_task": "Product owner"
+    },
+    {
+     "evidence": "Tomas Berg leads backend development.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Tomas Berg",
+     "role_or_task": "Leads backend development"
+    },
+    {
+     "evidence": "Hana Sato owns the patient interface.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Hana Sato",
+     "role_or_task": "Owns the patient interface"
+    },
+    {
+     "evidence": "Callum Reid is responsible for testing and release approval.",
+     "source": "clinic_proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Callum Reid",
+     "role_or_task": "Responsible for testing and release approval"
+    },
+    {
+     "evidence": "ID: CP-001 | Task: Design booking form | Owner: Hana | Due: 2027-02-01",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Hana",
+     "role_or_task": "Design booking form, monthly report, staff accounts, review booking form, review monthly report"
+    },
+    {
+     "evidence": "ID: CP-002 | Task: Design clinician calendar | Owner: Callum | Due: 2027-02-02",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Callum",
+     "role_or_task": "Design clinician calendar, audit record, cancellation page, review clinician calendar, review audit record, request test environment"
+    },
+    {
+     "evidence": "ID: CP-003 | Task: Design patient sign-in | Owner: Priya | Due: 2027-02-03",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Priya",
+     "role_or_task": "Design patient sign‑in, site settings, review patient sign‑in, review site settings, collect examples from each site"
+    },
+    {
+     "evidence": "ID: CP-004 | Task: Design reminder text | Owner: Tomas | Due: 2027-02-04",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Tomas",
+     "role_or_task": "Design reminder text, room directory, cancellation page, review reminder text, review room directory, correct Northgate room names"
+    },
+    {
+     "evidence": "ID: CP-030 | Task: Review cancellation page | Owner: Callum | Due: 2027-02-02 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv (chunk 3)",
+     "verified": false,
+     "origin": "model",
+     "person": "Callum",
+     "role_or_task": "Responsible for testing, documenting, translating, checking accessibility, and measuring speed of various features such as cancellation page, reminder text, room directory, clinician calendar, audit record, and others."
+    },
+    {
+     "evidence": "ID: CP-031 | Task: Test booking form | Owner: Priya | Due: 2027-02-03 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv (chunk 3)",
+     "verified": false,
+     "origin": "model",
+     "person": "Priya",
+     "role_or_task": "Responsible for testing, documenting, translating, checking accessibility, and measuring speed of multiple components including booking form, monthly report, staff accounts, cancellation page, and others."
+    },
+    {
+     "evidence": "ID: CP-032 | Task: Test clinician calendar | Owner: Tomas | Due: 2027-02-04 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv (chunk 3)",
+     "verified": false,
+     "origin": "model",
+     "person": "Tomas",
+     "role_or_task": "Responsible for testing, documenting, translating, checking accessibility, and measuring speed of various items such as clinician calendar, audit record, site settings, room directory, and others."
+    },
+    {
+     "evidence": "ID: CP-033 | Task: Test patient sign-in | Owner: Hana | Due: 2027-02-05 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv (chunk 3)",
+     "verified": false,
+     "origin": "model",
+     "person": "Hana",
+     "role_or_task": "Responsible for testing, documenting, translating, checking accessibility, and measuring speed of components including patient sign‑in, reminder text, site settings, monthly report, and others."
+    },
+    {
+     "evidence": "ID: CP-098 | Task: Release room directory | Owner: Callum | Due: 2027-04-14 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Callum",
+     "role_or_task": "Release room directory; Clean up reminder text; Clean up room directory"
+    },
+    {
+     "evidence": "ID: CP-099 | Task: Release staff accounts | Owner: Priya | Due: 2027-04-15 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Priya",
+     "role_or_task": "Release staff accounts; Clean up monthly report; Clean up staff accounts"
+    },
+    {
+     "evidence": "ID: CP-100 | Task: Release cancellation page | Owner: Tomas | Due: 2027-04-16 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Tomas",
+     "role_or_task": "Release cancellation page; Clean up audit record; Clean up cancellation page"
+    },
+    {
+     "evidence": "ID: CP-101 | Task: Collect feedback on booking form | Owner: Hana | Due: 2027-04-17 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "person": "Hana",
+     "role_or_task": "Collect feedback on booking form; Clean up site settings; Collect feedback on monthly report"
+    }
+   ]
+  },
+  "risks": {
+   "not_found": [],
+   "coverage": {
+    "chunks_used": 20,
+    "chunks_total": 20,
+    "task_rows_checked": 120,
+    "partial": false
+   },
+   "risks": [
+    {
+     "evidence": "SMS reminders depend on a signed contract with the messaging supplier, and that contract has not been signed",
+     "source": "clinic_proposal.pdf (chunk 2)",
+     "verified": false,
+     "origin": "model",
+     "description": "SMS reminder service depends on a signed contract with the messaging supplier, which has not been signed",
+     "category": "dependency",
+     "severity": "high",
+     "forecast": "SMS reminder service likely to miss its 26 March 2027 deadline, causing downstream delays to the pilot and full launch",
+     "suggested_mitigation": "Assign Priya to follow up and secure the contract signature immediately, setting a firm deadline"
+    },
+    {
+     "evidence": "Access to the medical record system requires a security review by the hospital trust",
+     "source": "clinic_proposal.pdf (chunk 2)",
+     "verified": false,
+     "origin": "model",
+     "description": "Access to the medical record system requires a security review by the hospital trust, which is pending",
+     "category": "dependency",
+     "severity": "high",
+     "forecast": "Without the security review, integration may be delayed, threatening the booking prototype milestone on 19 February 2027",
+     "suggested_mitigation": "Schedule the security review early and track its progress with the trust’s security team"
+    },
+    {
+     "evidence": "Tomas reported that the calendar import failed for the Northgate site because room names do not match. The import has to be repeated after the names are corrected, which puts the prototype about one week behind",
+     "source": "review_notes.txt (chunk 0)",
+     "verified": false,
+     "origin": "model",
+     "description": "Calendar import failed for the Northgate site because room names do not match, putting the prototype about one week behind schedule",
+     "category": "schedule",
+     "severity": "high",
+     "forecast": "Prototype may miss the 19 February 2027 deadline, impacting the pilot start and overall timeline",
+     "suggested_mitigation": "Prioritize correcting room names and allocate extra resources to re‑run the import promptly"
+    },
+    {
+     "evidence": "Callum cannot start load testing because the test environment has not been provided by the hospital trust",
+     "source": "review_notes.txt (chunk 0)",
+     "verified": false,
+     "origin": "model",
+     "description": "Load testing cannot start because the test environment has not been provided by the hospital trust",
+     "category": "dependency",
+     "severity": "medium",
+     "forecast": "Delayed load testing could push back testing completion, risking the release schedule",
+     "suggested_mitigation": "Escalate the request to the hospital trust and arrange an alternative temporary environment if needed"
+    },
+    {
+     "evidence": "Open issue: nobody has been named to write the staff training guide",
+     "source": "review_notes.txt (chunk 0)",
+     "verified": false,
+     "origin": "model",
+     "description": "No team member has been assigned to write the staff training guide",
+     "category": "resource",
+     "severity": "medium",
+     "forecast": "Lack of training material may delay staff readiness for launch, causing possible slippage",
+     "suggested_mitigation": "Assign a team member (e.g., Hana) to develop the guide and set a clear due date"
+    },
+    {
+     "evidence": "Decision pending: whether appointment data is stored in the trust data centre or in the cloud. The hospital trust security team must decide",
+     "source": "review_notes.txt (chunk 0)",
+     "verified": false,
+     "origin": "model",
+     "description": "Decision pending on whether appointment data is stored in the trust data centre or in the cloud; the hospital trust security team must decide",
+     "category": "dependency",
+     "severity": "medium",
+     "forecast": "Unresolved data‑storage decision could delay system deployment and compliance checks",
+     "suggested_mitigation": "Schedule a decision meeting with the security team and define criteria to reach a decision quickly"
+    },
+    {
+     "evidence": "Depends On: Supplier contract",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Documentation of audit record is blocked pending supplier contract",
+     "category": "dependency",
+     "severity": "high",
+     "forecast": "If the supplier contract is not secured, the audit record documentation will be delayed, potentially pushing back its release and jeopardizing the overall launch schedule",
+     "suggested_mitigation": "Expedite approval of the supplier contract and assign a dedicated owner to track its status"
+    },
+    {
+     "evidence": "ID: CP-017 | Task: Build site settings | Owner: Hana | Due: 2027-02-17 | Status: Blocked | Depends On: Test environment",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Build site settings (CP-017) is blocked because it depends on a test environment that has not been provided",
+     "category": "dependency",
+     "severity": "high",
+     "forecast": "Site settings will be delayed, threatening the Booking prototype milestone on 19 February 2027",
+     "suggested_mitigation": "Expedite the request for the test environment (e.g., have Callum request it immediately)"
+    },
+    {
+     "evidence": "ID: CP-078 | Task: Measure speed of room directory | Owner: (blank) | Due: 2027-03-22 | Status: Blocked | Depends On: Security review",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Measure speed of room directory (CP-078) is blocked and has no assigned owner, depending on a pending security review",
+     "category": "dependency",
+     "severity": "high",
+     "forecast": "Performance measurement for the room directory will be delayed, potentially pushing the full launch beyond 28 May 2027",
+     "suggested_mitigation": "Schedule the security review promptly and assign a responsible owner for the task"
+    },
+    {
+     "evidence": "ID: CP-029 | Task: Review staff accounts | Owner: (blank) | Due: 2027-02-01 | Status: In Progress",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Review staff accounts (CP-029) has no assigned owner",
+     "category": "resource",
+     "severity": "medium",
+     "forecast": "The review may be delayed, causing slippage in the staff accounts release and affecting downstream testing",
+     "suggested_mitigation": "Assign a clear owner to the task as soon as possible"
+    },
+    {
+     "evidence": "ID: CP-064 | Task: Check accessibility of reminder text | Owner: (blank) | Due: 2027-03-08 | Status: Not Started",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Check accessibility of reminder text (CP-064) has no assigned owner",
+     "category": "resource",
+     "severity": "medium",
+     "forecast": "Accessibility checks may be missed, leading to compliance rework and possible launch delays",
+     "suggested_mitigation": "Designate an owner responsible for completing the accessibility check"
+    },
+    {
+     "evidence": "ID: CP-103 | Task: Collect feedback on patient sign‑in | Owner: Priya | Due: 2027-04-19 | Status: Blocked | Depends On: Room names",
+     "source": "clinic_tasks.csv",
+     "verified": false,
+     "origin": "model",
+     "description": "Collect feedback on patient sign‑in is blocked because it depends on room names that have not yet been completed.",
+     "category": "dependency",
+     "severity": "medium",
+     "forecast": "Delay in patient sign‑in feedback could push the Northgate site pilot beyond its 23 April 2027 target.",
+     "suggested_mitigation": "Prioritise completion and approval of the room name corrections before the task due date."
+    },
+    {
+     "evidence": "ID: CP-111 | Task: Clean up booking form | Owner: (blank) | Due: 2027-04-27 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Clean up booking form has no assigned owner, leaving it unassigned.",
+     "category": "resource",
+     "severity": "high",
+     "forecast": "Without an owner the task may miss its 27 April 2027 due date, jeopardising the full launch schedule.",
+     "suggested_mitigation": "Immediately assign a responsible team member to own and track the task."
+    }
+   ]
+  },
+  "blockers": {
+   "not_found": [],
+   "coverage": {
+    "chunks_used": 20,
+    "chunks_total": 20,
+    "task_rows_checked": 120,
+    "partial": false
+   },
+   "action_items": [
+    {
+     "evidence": "ID: CP-013 | Task: Build patient sign-in | Owner: Hana | Due: 2027-02-13 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Build patient sign-in",
+     "owner": "Hana",
+     "due_date": "2027-02-13",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-014 | Task: Build reminder text | Owner: Callum | Due: 2027-02-14 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Build reminder text",
+     "owner": "Callum",
+     "due_date": "2027-02-14",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-015 | Task: Build monthly report | Owner: Priya | Due: 2027-02-15 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Build monthly report",
+     "owner": "Priya",
+     "due_date": "2027-02-15",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-016 | Task: Build audit record | Owner: Tomas | Due: 2027-02-16 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Build audit record",
+     "owner": "Tomas",
+     "due_date": "2027-02-16",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-017 | Task: Build site settings | Owner: Hana | Due: 2027-02-17 | Status: Blocked | Depends On: Test environment",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Build site settings",
+     "owner": "Hana",
+     "due_date": "2027-02-17",
+     "status": "open"
+    },
+    {
+     "evidence": "Tomas to correct the Northgate room names by 15 January 2027.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Correct the Northgate room names",
+     "owner": "Tomas",
+     "due_date": "15 January 2027",
+     "status": "open"
+    },
+    {
+     "evidence": "Priya to send the messaging supplier contract for signature by 18 January 2027.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Send the messaging supplier contract for signature",
+     "owner": "Priya",
+     "due_date": "18 January 2027",
+     "status": "open"
+    },
+    {
+     "evidence": "Callum to request the test environment from the hospital trust by 14 January 2027.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Request the test environment from the hospital trust",
+     "owner": "Callum",
+     "due_date": "14 January 2027",
+     "status": "open"
+    },
+    {
+     "evidence": "Priya will collect examples from each site before the next review.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Collect examples from each site before the next review",
+     "owner": "Priya",
+     "due_date": null,
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-065 | Task: Check accessibility of monthly report | Owner: Hana | Due: 2027-03-09 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Check accessibility of monthly report",
+     "owner": "Hana",
+     "due_date": "2027-03-09",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-066 | Task: Check accessibility of audit record | Owner: Callum | Due: 2027-03-10 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Check accessibility of audit record",
+     "owner": "Callum",
+     "due_date": "2027-03-10",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-067 | Task: Check accessibility of site settings | Owner: Priya | Due: 2027-03-11 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Check accessibility of site settings",
+     "owner": "Priya",
+     "due_date": "2027-03-11",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-068 | Task: Check accessibility of room directory | Owner: Tomas | Due: 2027-03-12 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Check accessibility of room directory",
+     "owner": "Tomas",
+     "due_date": "2027-03-12",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-069 | Task: Check accessibility of staff accounts | Owner: Hana | Due: 2027-03-13 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Check accessibility of staff accounts",
+     "owner": "Hana",
+     "due_date": "2027-03-13",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-070 | Task: Check accessibility of cancellation page | Owner: Callum | Due: 2027-03-14 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Check accessibility of cancellation page",
+     "owner": "Callum",
+     "due_date": "2027-03-14",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-071 | Task: Measure speed of booking form | Owner: Priya | Due: 2027-03-15 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Measure speed of booking form",
+     "owner": "Priya",
+     "due_date": "2027-03-15",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-072 | Task: Measure speed of clinician calendar | Owner: Tomas | Due: 2027-03-16 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Measure speed of clinician calendar",
+     "owner": "Tomas",
+     "due_date": "2027-03-16",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-029 | Task: Review staff accounts | Owner: (blank) | Due: 2027-02-01 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Review staff accounts",
+     "owner": null,
+     "due_date": "2027-02-01",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-030 | Task: Review cancellation page | Owner: Callum | Due: 2027-02-02 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Review cancellation page",
+     "owner": "Callum",
+     "due_date": "2027-02-02",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-031 | Task: Test booking form | Owner: Priya | Due: 2027-02-03 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test booking form",
+     "owner": "Priya",
+     "due_date": "2027-02-03",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-032 | Task: Test clinician calendar | Owner: Tomas | Due: 2027-02-04 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test clinician calendar",
+     "owner": "Tomas",
+     "due_date": "2027-02-04",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-033 | Task: Test patient sign-in | Owner: Hana | Due: 2027-02-05 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test patient sign-in",
+     "owner": "Hana",
+     "due_date": "2027-02-05",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-034 | Task: Test reminder text | Owner: Callum | Due: 2027-02-06 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test reminder text",
+     "owner": "Callum",
+     "due_date": "2027-02-06",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-035 | Task: Test monthly report | Owner: Priya | Due: 2027-02-07 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test monthly report",
+     "owner": "Priya",
+     "due_date": "2027-02-07",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-036 | Task: Test audit record | Owner: Tomas | Due: 2027-02-08 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test audit record",
+     "owner": "Tomas",
+     "due_date": "2027-02-08",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-037 | Task: Test site settings | Owner: Hana | Due: 2027-02-09 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test site settings",
+     "owner": "Hana",
+     "due_date": "2027-02-09",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-038 | Task: Test room directory | Owner: Callum | Due: 2027-02-10 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test room directory",
+     "owner": "Callum",
+     "due_date": "2027-02-10",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-039 | Task: Test staff accounts | Owner: Priya | Due: 2027-02-11 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test staff accounts",
+     "owner": "Priya",
+     "due_date": "2027-02-11",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-040 | Task: Test cancellation page | Owner: Tomas | Due: 2027-02-12 | Status: In Progress | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Test cancellation page",
+     "owner": "Tomas",
+     "due_date": "2027-02-12",
+     "status": "in progress"
+    },
+    {
+     "evidence": "ID: CP-041 | Task: Document booking form | Owner: Hana | Due: 2027-03-13 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document booking form",
+     "owner": "Hana",
+     "due_date": "2027-03-13",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-042 | Task: Document clinician calendar | Owner: Callum | Due: 2027-03-14 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document clinician calendar",
+     "owner": "Callum",
+     "due_date": "2027-03-14",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-043 | Task: Document patient sign-in | Owner: Priya | Due: 2027-03-15 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document patient sign-in",
+     "owner": "Priya",
+     "due_date": "2027-03-15",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-044 | Task: Document reminder text | Owner: Tomas | Due: 2027-03-16 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document reminder text",
+     "owner": "Tomas",
+     "due_date": "2027-03-16",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-045 | Task: Document monthly report | Owner: Hana | Due: 2027-03-17 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document monthly report",
+     "owner": "Hana",
+     "due_date": "2027-03-17",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-046 | Task: Document audit record | Owner: Callum | Due: 2027-03-18 | Status: Blocked | Depends On: Supplier contract",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document audit record",
+     "owner": "Callum",
+     "due_date": "2027-03-18",
+     "status": null
+    },
+    {
+     "evidence": "ID: CP-047 | Task: Document site settings | Owner: Priya | Due: 2027-03-19 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Document site settings",
+     "owner": "Priya",
+     "due_date": "2027-03-19",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-089 | Task: Prepare training for staff accounts | Owner: Hana | Due: 2027-04-05 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Prepare training for staff accounts",
+     "owner": "Hana",
+     "due_date": "2027-04-05",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-090 | Task: Prepare training for cancellation page | Owner: Callum | Due: 2027-04-06 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Prepare training for cancellation page",
+     "owner": "Callum",
+     "due_date": "2027-04-06",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-091 | Task: Release booking form | Owner: Priya | Due: 2027-04-07 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release booking form",
+     "owner": "Priya",
+     "due_date": "2027-04-07",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-092 | Task: Release clinician calendar | Owner: Tomas | Due: 2027-04-08 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release clinician calendar",
+     "owner": "Tomas",
+     "due_date": "2027-04-08",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-093 | Task: Release patient sign-in | Owner: Hana | Due: 2027-04-09 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release patient sign-in",
+     "owner": "Hana",
+     "due_date": "2027-04-09",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-094 | Task: Release reminder text | Owner: Callum | Due: 2027-04-10 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release reminder text",
+     "owner": "Callum",
+     "due_date": "2027-04-10",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-095 | Task: Release monthly report | Owner: Priya | Due: 2027-04-11 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release monthly report",
+     "owner": "Priya",
+     "due_date": "2027-04-11",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-096 | Task: Release audit record | Owner: Tomas | Due: 2027-04-12 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release audit record",
+     "owner": "Tomas",
+     "due_date": "2027-04-12",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-097 | Task: Release site settings | Owner: Hana | Due: 2027-04-13 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Release site settings",
+     "owner": "Hana",
+     "due_date": "2027-04-13",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-114 | Task: Clean up reminder text | Owner: Callum | Due: 2027-04-02 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up reminder text",
+     "owner": "Callum",
+     "due_date": "2027-04-02",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-115 | Task: Clean up monthly report | Owner: Priya | Due: 2027-04-03 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up monthly report",
+     "owner": "Priya",
+     "due_date": "2027-04-03",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-116 | Task: Clean up audit record | Owner: Tomas | Due: 2027-04-04 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up audit record",
+     "owner": "Tomas",
+     "due_date": "2027-04-04",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-117 | Task: Clean up site settings | Owner: Hana | Due: 2027-04-05 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up site settings",
+     "owner": "Hana",
+     "due_date": "2027-04-05",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-118 | Task: Clean up room directory | Owner: Callum | Due: 2027-04-06 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up room directory",
+     "owner": "Callum",
+     "due_date": "2027-04-06",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-119 | Task: Clean up staff accounts | Owner: Priya | Due: 2027-04-07 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up staff accounts",
+     "owner": "Priya",
+     "due_date": "2027-04-07",
+     "status": "open"
+    },
+    {
+     "evidence": "ID: CP-120 | Task: Clean up cancellation page | Owner: Tomas | Due: 2027-04-08 | Status: Not Started | Depends On: (blank)",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "task": "Clean up cancellation page",
+     "owner": "Tomas",
+     "due_date": "2027-04-08",
+     "status": "open"
+    }
+   ],
+   "blockers": [
+    {
+     "evidence": "Tomas reported that the calendar import failed for the Northgate site because room names do not match. The import has to be repeated after the names are corrected, which puts the prototype about one week behind.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Calendar import failed for the Northgate site because room names do not match, putting the prototype about one week behind",
+     "affected_work": "prototype development",
+     "owner": null
+    },
+    {
+     "evidence": "Callum cannot start load testing because the test environment has not been provided by the hospital trust.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Load testing cannot start because the test environment has not been provided by the hospital trust",
+     "affected_work": "load testing",
+     "owner": null
+    },
+    {
+     "evidence": "Open issue: nobody has been named to write the staff training guide.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Nobody has been named to write the staff training guide",
+     "affected_work": "staff training guide",
+     "owner": null
+    },
+    {
+     "evidence": "ID: CP-017 | Task: Build site settings | Owner: Hana | Due: 2027-02-17 | Status: Blocked | Depends On: Test environment",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "rule",
+     "description": "Build site settings is marked as blocked in the task list.",
+     "affected_work": "Build site settings",
+     "owner": "Hana"
+    },
+    {
+     "evidence": "ID: CP-046 | Task: Document audit record | Owner: Callum | Due: 2027-03-18 | Status: Blocked | Depends On: Supplier contract",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "rule",
+     "description": "Document audit record is marked as blocked in the task list.",
+     "affected_work": "Document audit record",
+     "owner": "Callum"
+    },
+    {
+     "evidence": "ID: CP-078 | Task: Measure speed of room directory | Owner: (blank) | Due: 2027-03-22 | Status: Blocked | Depends On: Security review",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "rule",
+     "description": "Measure speed of room directory is marked as blocked in the task list.",
+     "affected_work": "Measure speed of room directory",
+     "owner": null
+    },
+    {
+     "evidence": "ID: CP-103 | Task: Collect feedback on patient sign-in | Owner: Priya | Due: 2027-04-19 | Status: Blocked | Depends On: Room names",
+     "source": "clinic_tasks.csv",
+     "verified": true,
+     "origin": "rule",
+     "description": "Collect feedback on patient sign-in is marked as blocked in the task list.",
+     "affected_work": "Collect feedback on patient sign-in",
+     "owner": "Priya"
+    }
+   ],
+   "pending_decisions": [
+    {
+     "evidence": "Decision pending: whether appointment data is stored in the trust data centre or in the cloud. The hospital trust security team must decide.",
+     "source": "review_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Whether appointment data is stored in the trust data centre or in the cloud",
+     "needs_input_from": "hospital trust security team"
+    }
+   ]
+  }
+ }
+}

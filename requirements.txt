@@ -1,0 +1,11 @@
+streamlit>=1.50,<2
+plotly>=6.0,<8
+pandas>=2.2,<4
+numpy>=1.26,<3
+pdfplumber>=0.11,<1
+python-docx>=1.1,<2
+chromadb>=1.0,<2          # also runs the MiniLM search model, so PyTorch is not needed
+tokenizers>=0.15,<1       # version 1.0 does not work with chromadb's search model
+python-dotenv>=1.0,<2
+groq>=0.11,<2
+google-genai>=1.0

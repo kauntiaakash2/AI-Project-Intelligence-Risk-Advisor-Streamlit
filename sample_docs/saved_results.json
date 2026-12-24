@@ -1,0 +1,323 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "recorded": "2026-12-22T08:50:00+00:00",
+ "analysis": {
+  "scope": {
+   "not_found": [],
+   "coverage": {
+    "chunks_used": 4,
+    "chunks_total": 4,
+    "task_rows_checked": 6,
+    "partial": false
+   },
+   "goals": [
+    {
+     "evidence": "Goal Build a web app that lets student clubs create events, manage registrations and send reminders. The target is a working beta for 200 users by 15 December.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "Build a web app that lets student clubs create events, manage registrations and send reminders. The target is a working beta for 200 users by 15 December."
+    }
+   ],
+   "milestones": [
+    {
+     "evidence": "Milestone 1 (UI mockups and database schema) is due 10 November.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Milestone 1 (UI mockups and database schema)",
+     "due_date": "10 November"
+    },
+    {
+     "evidence": "Milestone 2 (event and registration APIs) is due 24 November.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Milestone 2 (event and registration APIs)",
+     "due_date": "24 November"
+    },
+    {
+     "evidence": "Milestone 3 (check-in and reminders) is due 8 December.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Milestone 3 (check-in and reminders)",
+     "due_date": "8 December"
+    },
+    {
+     "evidence": "Final testing and deployment finish on 15 December.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Final testing and deployment",
+     "due_date": "15 December"
+    }
+   ],
+   "deliverables": [
+    {
+     "evidence": "Scope The project covers event creation, QR-code check-in, email reminders and an admin dashboard.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Event creation",
+     "description": null
+    },
+    {
+     "evidence": "Scope The project covers event creation, QR-code check-in, email reminders and an admin dashboard.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "QR-code check-in",
+     "description": null
+    },
+    {
+     "evidence": "Scope The project covers event creation, QR-code check-in, email reminders and an admin dashboard.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Email reminders",
+     "description": null
+    },
+    {
+     "evidence": "Scope The project covers event creation, QR-code check-in, email reminders and an admin dashboard.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Admin dashboard",
+     "description": null
+    },
+    {
+     "evidence": "The target is a working beta for 200 users by 15 December.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "name": "Working beta",
+     "description": "Beta supporting up to 200 users"
+    }
+   ],
+   "out_of_scope": [
+    {
+     "evidence": "Payment integration is explicitly out of scope for this release.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "Payment integration"
+    }
+   ],
+   "responsibilities": [
+    {
+     "evidence": "Riya leads the backend",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Riya",
+     "role_or_task": "Leads the backend"
+    },
+    {
+     "evidence": "Arjun owns the frontend",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Arjun",
+     "role_or_task": "Owns the frontend"
+    },
+    {
+     "evidence": "Meera handles QA and documentation",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "person": "Meera",
+     "role_or_task": "Handles QA and documentation"
+    }
+   ]
+  },
+  "risks": {
+   "not_found": [],
+   "coverage": {
+    "chunks_used": 4,
+    "chunks_total": 4,
+    "task_rows_checked": 6,
+    "partial": false
+   },
+   "risks": [
+    {
+     "evidence": "Riya said the events API is delayed by three days because the database migration failed twice.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Events API is delayed due to repeated database migration failures, pushing the Milestone 2 deadline past its due date",
+     "category": "schedule",
+     "severity": "high",
+     "forecast": "Milestone 2 (event and registration APIs) will be missed, causing downstream delays to subsequent milestones",
+     "suggested_mitigation": "Riya should prioritize fixing the migration and deliver the API contract immediately, possibly reallocating resources to accelerate completion"
+    },
+    {
+     "evidence": "Arjun reported the registration form is 70% complete but blocked on the final API contract from the backend.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Registration form UI is blocked awaiting the final API contract from the backend, causing it to miss its due date",
+     "category": "schedule",
+     "severity": "high",
+     "forecast": "Frontend work will not be ready for integration, risking delay of Milestone 2 and the overall beta release",
+     "suggested_mitigation": "Arjun should coordinate closely with Riya to obtain the API contract early and adjust the UI timeline accordingly"
+    },
+    {
+     "evidence": "Email reminder service | Owner: (blank) | Due: 2026-12-06 | Status: Not Started | Depends On: SMTP approval",
+     "source": "tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "Email reminder service has no assigned owner and depends on unapproved SMTP relay, leaving it unfinished past its due date",
+     "category": "dependency",
+     "severity": "high",
+     "forecast": "Reminder emails will not be sent, violating functional requirement FR-3 and jeopardizing Milestone 3 completion",
+     "suggested_mitigation": "Assign a responsible team member (e.g., Meera) and expedite SMTP relay approval with IT"
+    },
+    {
+     "evidence": "QR check-in | Owner: Arjun | Due: 2026-12-08 | Status: Not Started | Depends On: Registration form UI",
+     "source": "tasks.csv",
+     "verified": true,
+     "origin": "model",
+     "description": "QR check‑in feature is not started and depends on the delayed registration form UI",
+     "category": "dependency",
+     "severity": "medium",
+     "forecast": "Check‑in functionality will miss its 8 December deadline, affecting Milestone 3 delivery",
+     "suggested_mitigation": "Accelerate completion of the registration form UI and allocate additional development time to the QR check‑in task"
+    },
+    {
+     "evidence": "Open issue: no one has been assigned to the deployment pipeline yet.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Deployment pipeline has no owner and remains not started, threatening the final testing and deployment schedule",
+     "category": "resource",
+     "severity": "medium",
+     "forecast": "Lack of a deployment pipeline could delay the final release on 15 December",
+     "suggested_mitigation": "Assign ownership of the deployment pipeline (e.g., to Riya) and define a concrete implementation plan promptly"
+    },
+    {
+     "evidence": "Decision pending: whether to use PostgreSQL or stay on SQLite for the beta. Needs input from the faculty mentor.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "Decision on whether to use PostgreSQL or SQLite is pending faculty mentor input, creating a dependency gap for backend work",
+     "category": "dependency",
+     "severity": "medium",
+     "forecast": "Uncertainty about the database may stall backend migration and API development, impacting upcoming milestones",
+     "suggested_mitigation": "Escalate the decision to the faculty mentor for a rapid resolution"
+    },
+    {
+     "evidence": "Task: Deployment pipeline | Owner: (blank) | Due: 2026-12-12 | Status: Not Started | Depends On: (blank)",
+     "source": "tasks.csv",
+     "verified": true,
+     "origin": "rule",
+     "description": "1 open task has no owner: Deployment pipeline.",
+     "category": "resource",
+     "severity": "medium",
+     "forecast": "Unowned work may not start or finish on time.",
+     "suggested_mitigation": "Assign an owner to each task."
+    },
+    {
+     "evidence": "Task: Events API | Owner: Riya | Due: 2026-11-24 | Status: In Progress | Depends On: Create DB schema",
+     "source": "tasks.csv",
+     "verified": true,
+     "origin": "rule",
+     "description": "2 open tasks have passed the due date without being closed: Events API, Deployment pipeline.",
+     "category": "schedule",
+     "severity": "high",
+     "forecast": "Later work and milestones may slip.",
+     "suggested_mitigation": "Agree a new date or reduce scope for each task."
+    }
+   ]
+  },
+  "blockers": {
+   "not_found": [],
+   "coverage": {
+    "chunks_used": 4,
+    "chunks_total": 4,
+    "task_rows_checked": 6,
+    "partial": false
+   },
+   "action_items": [
+    {
+     "evidence": "Riya to fix the migration and share the API contract by 21 November.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Fix the migration and share the API contract",
+     "owner": "Riya",
+     "due_date": "21 November",
+     "status": null
+    },
+    {
+     "evidence": "Meera to write test cases for registration by 23 November.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Write test cases for registration",
+     "owner": "Meera",
+     "due_date": "23 November",
+     "status": null
+    },
+    {
+     "evidence": "Arjun to follow up with IT about the SMTP relay approval this week.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "task": "Follow up with IT about the SMTP relay approval",
+     "owner": "Arjun",
+     "due_date": null,
+     "status": null
+    }
+   ],
+   "blockers": [
+    {
+     "evidence": "Arjun reported the registration form is 70% complete but blocked on the final API contract from the backend.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "registration form is 70% complete but blocked on the final API contract from the backend",
+     "affected_work": "registration form",
+     "owner": "Arjun"
+    },
+    {
+     "evidence": "Riya said the events API is delayed by three days because the database migration failed twice.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "events API is delayed by three days because the database migration failed twice",
+     "affected_work": "events API",
+     "owner": "Riya"
+    },
+    {
+     "evidence": "Open issue: no one has been assigned to the deployment pipeline yet.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "no one has been assigned to the deployment pipeline yet",
+     "affected_work": "deployment pipeline",
+     "owner": null
+    },
+    {
+     "evidence": "The email reminder service depends on approval of the university SMTP relay, which is still pending.",
+     "source": "proposal.pdf",
+     "verified": true,
+     "origin": "model",
+     "description": "email reminder service depends on approval of the university SMTP relay, which is still pending",
+     "affected_work": "email reminder service",
+     "owner": null
+    }
+   ],
+   "pending_decisions": [
+    {
+     "evidence": "Decision pending: whether to use PostgreSQL or stay on SQLite for the beta. Needs input from the faculty mentor.",
+     "source": "meeting_notes.txt",
+     "verified": true,
+     "origin": "model",
+     "description": "whether to use PostgreSQL or stay on SQLite for the beta",
+     "needs_input_from": "faculty mentor"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+Weekly sync - 18 November
+
+Attendees: Riya, Arjun, Meera.
+
+Arjun reported the registration form is 70% complete but blocked on the final API contract from the backend.
+Riya said the events API is delayed by three days because the database migration failed twice.
+
+Decision pending: whether to use PostgreSQL or stay on SQLite for the beta. Needs input from the faculty mentor.
+
+Action items:
+- Riya to fix the migration and share the API contract by 21 November.
+- Meera to write test cases for registration by 23 November.
+- Arjun to follow up with IT about the SMTP relay approval this week.
+
+Open issue: no one has been assigned to the deployment pipeline yet.

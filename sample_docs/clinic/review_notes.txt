@@ -1,0 +1,21 @@
+Clinic portal - project review, 12 January 2027
+
+Attendees: Priya, Tomas, Hana, Callum.
+
+Tomas reported that the calendar import failed for the Northgate site because room names do not match.
+The import has to be repeated after the names are corrected, which puts the prototype about one week behind.
+Hana finished the booking screens and showed them to two reception staff. They asked for larger buttons.
+Callum cannot start load testing because the test environment has not been provided by the hospital trust.
+
+The team discussed how site managers will read the monthly report. Priya will collect examples from each site
+before the next review. No change to the agreed list of requirements was made during this meeting.
+
+Decision pending: whether appointment data is stored in the trust data centre or in the cloud. The hospital
+trust security team must decide.
+
+Action items:
+- Tomas to correct the Northgate room names by 15 January 2027.
+- Priya to send the messaging supplier contract for signature by 18 January 2027.
+- Callum to request the test environment from the hospital trust by 14 January 2027.
+
+Open issue: nobody has been named to write the staff training guide.
